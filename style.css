@@ -1,8 +1,8 @@
-
 body {
     background-color: #f5f5f5;
     font-family: Arial, sans-serif;
 }
+
 
 header {
     background-color: #ffe4ec;
@@ -12,6 +12,7 @@ header {
 header h1 {
     font-weight: bold;
 }
+
 
 .product-card {
     background-color: white;
@@ -30,6 +31,10 @@ header h1 {
     margin-bottom: 15px;
 }
 
+.product-card h5 {
+    font-weight: bold;
+}
+
 .product-card button {
     background-color: deeppink;
     color: white;
@@ -42,6 +47,19 @@ header h1 {
     background-color: #c71585;
 }
 
+
+#searchInput {
+    border-radius: 20px;
+    padding: 12px;
+}
+
+
 table {
     background-color: white;
 }
+
+
+footer {
+    margin-top: 50px;
+}
+
